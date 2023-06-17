@@ -14,3 +14,8 @@
 <li>💸 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Supported-Plugins">Supported Plugins</a></li>
 <li>🔖 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/PlaceholderAPI">PlaceholderAPI</a></li>
 </ul>
+
+<h2>📚 Other</h2>
+<ul>
+<li>🖥 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Data-Migration">Data Migration</a></li>
+</ul>
