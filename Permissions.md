@@ -8,6 +8,7 @@ Here is the list of all plugin permissions.
     * `coinsengine.command.currency.set` - Access to **/[currency] set** command.
     * `coinsengine.command.currency.take` - Access to **/[currency] take** command.
     * `coinsengine.command.currency.balance` - Access to **/[currency] balance** command.
+    * `coinsengine.command.currency.balance.others` - Access to **/[currency] balance** command on other players.
     * `coinsengine.command.currency.send` - Access to **/[currency] send** command.
     * `coinsengine.command.currency.top` - Access to **/[currency] top** command.
     * `coinsengine.command.reset` - Access to **/coinsengine reset** command.
