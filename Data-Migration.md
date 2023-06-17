@@ -2,4 +2,4 @@
 * **[PlayerPoints](https://www.spigotmc.org/resources/80745/)**
 * **GamePoints**
 
-To migrate player data, simply run command `/coinsengine migrate <plugin> <currency>` Where **<plugin>** is plugin name (see above), **currency** is currency identifier to migrate data to.
+To migrate player data, simply run command `/coinsengine migrate <plugin> <currency>` Where **[plugin]** is plugin name (see above), **[currency]** is currency identifier to migrate data to.
