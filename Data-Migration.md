@@ -7,3 +7,7 @@ To migrate player data, simply run command `/coinsengine migrate <plugin> <curre
 <blockquote>
 ⚠ <b>Note:</b> On period of migration, you must have the plugin (you migrate from) to be installed on the server!
 </blockquote>
+
+<blockquote>
+⚠ <b>Note #2:</b> Users, that are already exists in the CoinsEngine database, will not be migrated!
+</blockquote>
