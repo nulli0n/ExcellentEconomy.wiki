@@ -14,7 +14,8 @@ Take a look at <b>Navigation Menu</b> on the right side to browse wiki pages.
 <h3><a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Getting-Started">Getting Started</a> • <a href="https://www.spigotmc.org/resources/84121/">SpigotMC</a> • <a href="https://ko-fi.com/nightexpress">Donate</a></h3>
 </p>
 
+<!--
 <p>
 Having issues? Make sure to check out the <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/FAQ-&-Known-Issues">FAQ</a> first.
-</p>
+</p>-->
 </div>
