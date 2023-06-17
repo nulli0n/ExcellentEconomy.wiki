@@ -1,7 +1,8 @@
 Here is the list of all plugin permissions.
 
 * `coinsengine.*` - Access to all plugin functions.
-* `coinsengine.currency.[currency]` - Grants access to specified currency.
+* `coinsengine.currency.*` - Grants access to all currencies.
+    * `coinsengine.currency.[currency]` - Grants access to specified currency.
 * `coinsengine.command.*` - Access to all plugin commands.
     * `coinsengine.command.currency.give` - Access to **/[currency] give** command.
     * `coinsengine.command.currency.set` - Access to **/[currency] set** command.
