@@ -15,12 +15,10 @@ To run CoinsEngine, you must have at least **Java 17** installed. For supported 
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.20.1 | 🟢 Best | Native. Will produce best results.
-1.19.4 | 🟢 Best | Will produce best results.
-1.19.3 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
-1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
-1.18.2 | 🟢 Good | -
-1.17.2 | 🟡 Decent | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
+1.20.X | 🟢 Best | Native. Will produce best results.
+1.19.X | 🟢 Best | -
+1.18.X | 🟢 Good | -
+1.17.X | 🟡 Decent | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 
 <blockquote>
 ⚠ <b>Disclaimer:</b> There are no guarantees for the plugin features to work for clients connected from lower versions using ViaBackwards/ViaRewind and similar plugins.
