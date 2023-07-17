@@ -1,5 +1,7 @@
 The main plugin command name can be changed in the `config.yml`. By default it's `coinsengine` or `coe`.
 
+Command flag **-s** (silent) will execute command without notification to a player.
+
 **[]** - Optional, **<>** - Required
 
 * `/coe [help]` - List of all plugin commands.
@@ -10,9 +12,10 @@ The main plugin command name can be changed in the `config.yml`. By default it's
 ## Currency Commands
 Where `coins` is your custom currency command. In this example we will use the default one.
 
-* `/coins give <player> <amount>` - Give coins to a player.
-* `/coins take <player> <amount>` - Take coins off a player.
-* `/coins set <player> <amount>` - Set coins for a player.
+* `/coins give <player> <amount> [-s]` - Give coins to a player.
+* `/coins take <player> <amount> [-s]` - Take coins off a player.
+* `/coins set <player> <amount> [-s]` - Set coins for a player.
 * `/coins balance [player]` - View [player's] coins balance.
+* `/coins payments [player] [-s]` - Toggle [player's] coins payments acception.
 * `/coins send <player> <amount>` - Send your coins to other player.
 * `/coins top [page]` - View players with the most coins.
