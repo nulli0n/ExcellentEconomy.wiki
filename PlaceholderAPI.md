@@ -1,5 +1,6 @@
 Where `[currency]` is your custom currency identifier (equals to the currency file name).
 
+* `%coinsengine_server_balance_[currency]%` - Displays server (all players) currency balance formatted by currency settings.
 * `%coinsengine_balance_[currency]%` - Displays player's currency balance formatted by currency settings.
 * `%coinsengine_balance_raw_[currency]%` - Displays player's balance as a raw value.
 * `%coinsengine_balance_rounded_[currency]%` - Displays player's balance as a raw & rounded value (no zero decimals).
