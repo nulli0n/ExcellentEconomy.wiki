@@ -7,3 +7,5 @@ Plugin | Description
 [AdvancedMobArena](https://www.spigotmc.org/resources/26838/) | Use virtual currencies in arena shops, kits. Drop currencies from arena mobs!
 [ExtraStorage](https://www.spigotmc.org/resources/90379) | -
 [EconomyExchange](https://www.spigotmc.org/resources/107410/) | -
+[SpinToWin-Free](https://www.spigotmc.org/resources/110087/) | -
+[FlipCard](https://www.spigotmc.org/resources/104916/) | -
