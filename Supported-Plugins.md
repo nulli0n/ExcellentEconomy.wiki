@@ -5,3 +5,5 @@ Plugin | Description
 [EconomyShopGUI](https://www.spigotmc.org/resources/69927/) | Another great & free to use GUI shop plugin!
 [LootConomy](https://www.spigotmc.org/resources/83994/) | Drop money & currencies from blocks and mobs!
 [AdvancedMobArena](https://www.spigotmc.org/resources/26838/) | Use virtual currencies in arena shops, kits. Drop currencies from arena mobs!
+[ExtraStorage](https://www.spigotmc.org/resources/90379) | -
+[EconomyExchange](https://www.spigotmc.org/resources/107410/) | -
