@@ -7,6 +7,7 @@ Command flag **-s** (silent) will execute command without notification to a play
 * `/coe [help]` - List of all plugin commands.
 * `/coe reload` - Reload the plugin.
 * `/coe reset <player>` - Reset player's balance for all currencies.
+* `/coe wipe <currency>` - Reset currency data for all players.
 * `/coe migrate <plugin> <currency>` - Migrate player's data from specified plugin to specified currency.
 
 ## Currency Commands
