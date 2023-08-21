@@ -12,5 +12,6 @@ Here is the list of all plugin permissions.
     * `coinsengine.command.currency.send` - Access to **/[currency] send** command.
     * `coinsengine.command.currency.top` - Access to **/[currency] top** command.
     * `coinsengine.command.reset` - Access to **/coinsengine reset** command.
+    * `coinsengine.command.wipe` - Access to **/coinsengine wipe** command.
     * `coinsengine.command.migrate` - Access to **/coinsengine migrate** command.
     * `coinsengine.command.reload` - Access to **/coinsengine reload** command.
