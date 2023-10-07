@@ -11,7 +11,7 @@ Command flag **-s** (silent) will execute command without notification to a play
 * `/coe migrate <plugin> <currency>` - Migrate player's data from specified plugin to specified currency.
 
 ## Currency Commands
-Where `coins` is your custom currency command. In this example we will use the default one.
+Where `coins` is your custom currency command. In this example we will use the default one.  
 Flag `-nosave` will prevent force save of player's data after command execution.
 
 * `/coins give <player> <amount> [-s] [-nosave]` - Give coins to a player.
