@@ -19,4 +19,5 @@
 <ul>
 <li>🖥 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Data-Migration">Data Migration</a></li>
 <li>🪛 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Developer-API">Developer API</a></li>
+<li>📗 <a href="https://github.com/nulli0n/CoinsEngine-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
 </ul>
