@@ -20,4 +20,5 @@ Flag `-nosave` will prevent force save of player's data after command execution.
 * `/coins balance [player]` - View [player's] coins balance.
 * `/coins payments [player] [-s]` - Toggle [player's] coins payments acception.
 * `/coins send <player> <amount>` - Send your coins to other player.
+* `/coins exchange <currency> <amount>` - Exchange coins for other currency.
 * `/coins top [page]` - View players with the most coins.
