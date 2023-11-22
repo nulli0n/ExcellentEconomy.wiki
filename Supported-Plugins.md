@@ -10,3 +10,4 @@ Plugin | Description
 [EconomyExchange](https://www.spigotmc.org/resources/107410/) | -
 [SpinToWin-Free](https://www.spigotmc.org/resources/110087/) | -
 [FlipCard](https://www.spigotmc.org/resources/104916/) | -
+[DeluxeCoinflip](https://www.spigotmc.org/resources/79965/) | -
