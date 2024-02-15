@@ -1,13 +1,13 @@
-**CoinsEngine** has support for various plugins to migrate data from:
+**CoinsEngine** has support for the following plugins to migrate data from:
 * **[PlayerPoints](https://www.spigotmc.org/resources/80745/)**
-* **GamePoints**
+* **[Vault](https://www.spigotmc.org/resources/34315/)** (you must have an economy plugin that uses Vault API)
 
-To migrate player data, simply run command `/coinsengine migrate <plugin> <currency>` Where **[plugin]** is plugin name (see above), **[currency]** is currency identifier to migrate data to.
+To migrate player data, simply run command `/coinsengine migrate <plugin> <currency>` Where **[plugin]** is plugin name (see above), **[currency]** is CoinsEngine currency name (identifier) to migrate data to.
 
 <blockquote>
-⚠ <b>Note:</b> On period of migration, you must have the plugin (you migrate from) to be installed on the server!
+⚠ <b>WARNING:</b> All current player data for specified currency will be <b>overriden</b>!!!
 </blockquote>
 
 <blockquote>
-⚠ <b>Note #2:</b> Users, that are already exists in the CoinsEngine database, will not be migrated!
+<b>Note:</b> On period of migration, you must have the plugin (you migrate from) installed on the server!
 </blockquote>
