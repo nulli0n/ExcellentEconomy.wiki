@@ -32,7 +32,9 @@ CoinsEngineAPI.removeBalance(player, currency, amount); // Remove specified amou
 
 CoinsUser user = CoinsEngineAPI.getUserData(player); // Get player's data by player object.
 
-CoinsUser user = CoinsEngineAPI.getUserData(playerName); // Get player's data by player name.
+CoinsUser user = CoinsEngineAPI.getUserData(playerName); // Get player's data by player name. Make sure to check it for NULL.
+
+CoinsUser user = CoinsEngineAPI.getUserData(uuid); // Get player's data by player UUID. Make sure to check it for NULL.
 
 CoinsEngineAPI.getCurrencyManager().registerCurrency(myCurrency); // Register custom Currency.
 ```
