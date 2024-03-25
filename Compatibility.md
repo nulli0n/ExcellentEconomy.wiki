@@ -45,4 +45,4 @@ Plugin | Description
 
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
--- | -- | --
+[Towny](https://www.spigotmc.org/resources/72694/) | 🔴 Not supported | Only player accounts are supported in CoinsEngine
