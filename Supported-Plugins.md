@@ -16,4 +16,4 @@ Plugin | Description
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
 -- | -- | --
-[Towny](https://www.spigotmc.org/resources/72694/) | 🔴 Incompatible | Only player accounts are supported in CoinsEngine
+[Towny](https://www.spigotmc.org/resources/72694/) | 🔴 Incompatible, won't fix | Only player accounts are supported in CoinsEngine
