@@ -12,3 +12,8 @@ Plugin | Description
 [SpinToWin-Free](https://www.spigotmc.org/resources/110087/) | -
 [FlipCard](https://www.spigotmc.org/resources/104916/) | -
 [DeluxeCoinflip](https://www.spigotmc.org/resources/79965/) | -
+
+# ❌ Incompatible/Unsupported Plugins
+Plugin | State | Reason
+-- | -- | --
+[Towny](https://www.spigotmc.org/resources/72694/) | 🔴 Incompatible | Only player accounts are supported in CoinsEngine
